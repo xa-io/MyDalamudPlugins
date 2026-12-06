@@ -18,7 +18,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/Aethertek-Plugin-Manager/releases/download/v0.0.0.8/latest.zip",
     "LastUpdate": 1794358196,
     "Changelog": "Aethertek Plugin Manager for Dalamud.",
-    "DownloadCount": 486
+    "DownloadCount": 493
   },
   {
     "Author": "XA",
@@ -47,14 +47,14 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/XA-Database/releases/download/v0.0.0.51/latest.zip",
     "LastUpdate": 1795835563,
     "Changelog": "v0.0.0.51 release of XA-Database",
-    "DownloadCount": 5186
+    "DownloadCount": 5217
   },
   {
     "Author": "XA",
     "Name": "XA Slave",
     "InternalName": "XASlave",
     "RepoUrl": "https://aethertek.io/",
-    "AssemblyVersion": "0.0.0.73",
+    "AssemblyVersion": "0.0.0.74",
     "Punchline": "Don't manual.",
     "Description": "Don't manual.",
     "ApplicableVersion": "any",
@@ -67,11 +67,11 @@
       "ipc",
       "utility"
     ],
-    "DownloadLinkInstall": "https://github.com/xa-io/XA-Slave/releases/download/v0.0.0.73/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/xa-io/XA-Slave/releases/download/v0.0.0.73/latest.zip",
-    "LastUpdate": 1796490006,
-    "Changelog": "v0.0.0.73 release of XA Slave.",
-    "DownloadCount": 10399
+    "DownloadLinkInstall": "https://github.com/xa-io/XA-Slave/releases/download/v0.0.0.74/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/xa-io/XA-Slave/releases/download/v0.0.0.74/latest.zip",
+    "LastUpdate": 1796568769,
+    "Changelog": "v0.0.0.74 release of XA Slave.",
+    "DownloadCount": 10629
   },
   {
     "Author": "XA",
@@ -102,7 +102,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/XA-HUD-Navigator/releases/download/v0.0.0.12/latest.zip",
     "LastUpdate": 1794429535,
     "Changelog": "v0.0.0.12 release of XA-HUD-Navigator",
-    "DownloadCount": 1777
+    "DownloadCount": 1783
   },
   {
     "Author": "XA",
@@ -123,6 +123,6 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/XA-Zod/releases/download/v0.0.0.10/latest.zip",
     "LastUpdate": 1795809279,
     "Changelog": "XA Zod early beta access information.",
-    "DownloadCount": 290
+    "DownloadCount": 298
   }
 ]
