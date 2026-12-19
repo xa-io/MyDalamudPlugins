@@ -18,7 +18,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/Aethertek-Plugin-Manager/releases/download/v0.0.0.8/latest.zip",
     "LastUpdate": 1794358196,
     "Changelog": "Aethertek Plugin Manager for Dalamud.",
-    "DownloadCount": 514
+    "DownloadCount": 534
   },
   {
     "Author": "XA",
@@ -47,7 +47,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/XA-Database/releases/download/v0.0.0.51/latest.zip",
     "LastUpdate": 1795835563,
     "Changelog": "v0.0.0.51 release of XA-Database",
-    "DownloadCount": 5317
+    "DownloadCount": 5376
   },
   {
     "Author": "XA",
@@ -71,7 +71,7 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/XA-Slave/releases/download/v0.0.0.78/latest.zip",
     "LastUpdate": 1796597186,
     "Changelog": "v0.0.0.78 release of XA Slave.",
-    "DownloadCount": 11221
+    "DownloadCount": 11364
   },
   {
     "Author": "XA",
@@ -102,14 +102,14 @@
     "DownloadLinkUpdate": "https://github.com/xa-io/XA-HUD-Navigator/releases/download/v0.0.0.12/latest.zip",
     "LastUpdate": 1794429535,
     "Changelog": "v0.0.0.12 release of XA-HUD-Navigator",
-    "DownloadCount": 1800
+    "DownloadCount": 1806
   },
   {
     "Author": "XA",
     "Name": "XA Zod",
     "InternalName": "XAZod",
     "RepoUrl": "https://github.com/xa-io/XA-Zod",
-    "AssemblyVersion": "0.0.0.13",
+    "AssemblyVersion": "0.0.0.14",
     "Punchline": "Aethertek's private early beta testing environment.",
     "Description": "XA Zod is Aethertek's private early beta testing environment for experimental features. Participation is arranged through the Aethertek community. Downloading the plugin does not grant private access, and features may remain private indefinitely.",
     "ApplicableVersion": "any",
@@ -117,13 +117,12 @@
     "AcceptsFeedback": false,
     "Tags": [
       "XA",
-      "beta",
-      "aethertek"
+      "beta"
     ],
-    "DownloadLinkInstall": "https://github.com/xa-io/XA-Zod/releases/download/v0.0.0.13/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/xa-io/XA-Zod/releases/download/v0.0.0.13/latest.zip",
-    "LastUpdate": 1797083441,
+    "DownloadLinkInstall": "https://github.com/xa-io/XA-Zod/releases/download/v0.0.0.14/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/xa-io/XA-Zod/releases/download/v0.0.0.14/latest.zip",
+    "LastUpdate": 1797705139,
     "Changelog": "XA Zod early beta access information.",
-    "DownloadCount": 327
+    "DownloadCount": 348
   }
 ]
