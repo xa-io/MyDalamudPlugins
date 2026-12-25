@@ -54,7 +54,7 @@
     "Name": "XA Slave",
     "InternalName": "XASlave",
     "RepoUrl": "https://aethertek.io/",
-    "AssemblyVersion": "0.0.0.79",
+    "AssemblyVersion": "0.0.0.80",
     "Punchline": "Don't manual.",
     "Description": "Don't manual.",
     "ApplicableVersion": "any",
@@ -67,10 +67,10 @@
       "ipc",
       "utility"
     ],
-    "DownloadLinkInstall": "https://github.com/xa-io/XA-Slave/releases/download/v0.0.0.79/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/xa-io/XA-Slave/releases/download/v0.0.0.79/latest.zip",
-    "LastUpdate": 1798066673,
-    "Changelog": "v0.0.0.79 release of XA Slave.",
+    "DownloadLinkInstall": "https://github.com/xa-io/XA-Slave/releases/download/v0.0.0.80/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/xa-io/XA-Slave/releases/download/v0.0.0.80/latest.zip",
+    "LastUpdate": 1798213204,
+    "Changelog": "v0.0.0.80 release of XA Slave.",
     "DownloadCount": 11666
   },
   {
